@@ -1,2 +1,2 @@
 # MiPrimerRepositorio
-Aquí vamos a crear proyectos pequeños y nuevos para avanzar en el curso
+**Aquí vamos a crear proyectos pequeños y nuevos para avanzar en el curso**
